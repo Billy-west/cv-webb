@@ -1,0 +1,88 @@
+:root {
+    /* Färger */
+    --color-primary: #0d1b2a;
+    --color-accent: #3a7bd5;
+    --color-bg: #f0f4f8;
+    --color-text: #1a1a2e;
+
+    /* Spacing */
+    --space-sm: 0.5rem;
+    --space-md: 1rem;
+    --space-lg: 2rem;
+}
+
+body {
+
+    font-family: 'EB Garamond', Georgia, serif;
+}
+
+h1, h2 {
+    font-family: 'Cinzel', serif;
+    color: #4a1c17; /* Djup kunglig röd */
+    letter-spacing: 1px;
+}
+
+.wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    font-size: 19px;
+    line-height: 1.6;
+    color: #2b2620;
+    background-color: #f7f4eb; /* Lätt pergamentfärgad bakgrund */
+  
+}
+
+.sidebar {
+    flex-grow: 1;
+    flex-basis: 100px;
+
+    border-radius: 10px;
+}
+
+.main {
+    flex-grow: 999;
+    flex-basis: 0;
+    min-width: 50%;
+}
+.profilepicture{
+    border-radius: 50%;
+    padding: 1rem;
+}
+nav ul li{
+
+
+    gap: 1rem;
+    list-style: none;
+    padding: 0.5rem;
+
+    align-items: center;
+    
+}
+a{
+    display: inline-block;
+    padding: 0.4rem;
+
+    text-decoration: none; /* Removes the underline */
+    border-radius: 4px;   
+    transition: background-color 0.2s ease;
+    text-align: center;
+} 
+
+.card {
+    padding: 1.5rem;
+    border: 1px solid #ddd;
+    border-radius: 0.5rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+.skill-bar {
+    background-color: #e0e0e0;
+    border-radius: 10px;
+    height: 12px;
+    overflow: hidden;
+}
+
+.skill-progress {
+    background-color: var(--color-primary);
+    height: 100%;
+}
