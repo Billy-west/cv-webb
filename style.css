@@ -59,6 +59,7 @@ h1, h2, h3 {
     flex-basis: 100px;
     border-radius: 10px;
     background-color: var(--sidebar-color-bg);
+    padding: var(--space-lg);
 }
 
 .main {
@@ -92,6 +93,7 @@ a {
     box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
     background-color: var(--sidebar-card-color-bg);
     max-width: fit-content;
+    padding: var(--space-xlg);
 }
 .skill-bar {
     background-color: var(--color-bg);
